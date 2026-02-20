@@ -1,0 +1,17 @@
+export const quotes = [
+  { text: '生活不止眼前的苟且，还有诗和远方的田野。', author: '高晓松' },
+  { text: '成功的秘诀在于对目标坚忍不拔。', author: '本杰明·迪斯雷利' },
+  { text: '读书破万卷，下笔如有神。', author: '杜甫' },
+  { text: '知之者不如好之者，好之者不如乐之者。', author: '孔子' },
+  { text: 'The only way to do great work is to love what you do.', author: 'Steve Jobs' },
+  { text: '学而不思则罔，思而不学则殆。', author: '孔子' },
+  { text: '千里之行，始于足下。', author: '老子' },
+  { text: '志不强者智不达，言不信者行不果。', author: '墨子' },
+  { text: 'Stay hungry, stay foolish.', author: 'Steve Jobs' },
+  { text: '工欲善其事，必先利其器。', author: '孔子' },
+  { text: '不积跬步，无以至千里。', author: '荀子' },
+  { text: '行动是成功的阶梯，行动越多，登得越高。', author: '佚名' },
+  { text: '吾生也有涯，而知也无涯。', author: '庄子' },
+  { text: 'The best time to plant a tree was 20 years ago. The second best time is now.', author: '中国谚语' },
+  { text: '三人行，必有我师焉。', author: '孔子' },
+]
